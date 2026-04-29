@@ -1,16 +1,86 @@
-# React + Vite
+# ⚛️ Primeiros Exercícios de ReactJS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Repositório com os primeiros exercícios práticos de ReactJS, focados em **variáveis**, **interpolação** e **operações básicas** com JSX.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📚 Sobre o Projeto
 
-## React Compiler
+Este projeto foi criado para praticar os conceitos fundamentais do React, como declarar variáveis com `const`, exibir valores na tela usando `{}` e realizar operações matemáticas direto no JSX.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🗂️ Exercícios
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| #  | Tema                        |
+|----|-----------------------------|
+| 01 | Mostrar uma variável na tela |
+| 02 | Mostrar idade               |
+| 03 | Soma de dois números        |
+| 04 | Mostrar cidade e país       |
+| 05 | Variável booleana           |
+| 06 | Informações de uma pessoa   |
+| 07 | Preço de produto            |
+| 08 | Saudação                    |
+| 09 | Multiplicação               |
+| 10 | Ano atual                   |
+| 11 | Frase com 3 variáveis       |
+| 12 | Calcular idade aproximada   |
+| 13 | Número favorito             |
+| 14 | Temperatura                 |
+| 15 | Mini perfil                 |
+
+---
+
+## 🚀 Como Rodar
+
+**Pré-requisitos:** Node.js instalado na máquina.
+
+```bash
+# 1. Clone o repositório
+git clone https://github.com/seu-usuario/seu-repositorio.git
+
+# 2. Acesse a pasta
+cd seu-repositorio
+
+# 3. Instale as dependências
+npm install
+
+# 4. Rode o projeto
+npm run dev
+```
+
+Abra [http://localhost:5173](http://localhost:5173) no navegador.
+
+---
+
+## 🛠️ Tecnologias
+
+- [React](https://react.dev/)
+- [Vite](https://vite.dev/)
+- [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) — fonte utilizada no tema
+
+---
+
+## 📁 Estrutura
+
+```
+src/
+├── App.jsx   → componentes de cada exercício + layout principal
+└── App.css   → estilização com tema dark/terminal
+```
+
+---
+
+## 💡 Conceitos Praticados
+
+- Declaração de variáveis com `const`
+- Interpolação de variáveis no JSX com `{}`
+- Operações matemáticas dentro do JSX (`+`, `-`, `*`)
+- Conversão de booleano para string com `String()`
+- Renderização condicional com `useState`
+- Componentização — cada exercício é um componente separado
+
+---
+
+*Projeto desenvolvido durante os estudos iniciais de ReactJS.* 🚀
