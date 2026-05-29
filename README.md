@@ -31,23 +31,6 @@ Este projeto foi criado para praticar os conceitos fundamentais do React, como d
 | 15 | Mini perfil                 |
 
 ---
-
-## 🚀 Como Rodar
-
-**Pré-requisitos:** Node.js instalado na máquina.
-
-```bash
-# 1. Clone o repositório
-git clone https://github.com/seu-usuario/seu-repositorio.git
-
-# 2. Acesse a pasta
-cd seu-repositorio
-
-# 3. Instale as dependências
-npm install
-
-# 4. Rode o projeto
-npm run dev
 ```
 
 Abra [http://localhost:5173](http://localhost:5173) no navegador.
